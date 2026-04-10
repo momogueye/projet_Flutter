@@ -13,7 +13,6 @@ class DatabaseSeeder extends Seeder
     /**
      * Seed the application's database.
      */
-
 public function run(): void
 {
     $users = [
@@ -41,6 +40,11 @@ public function run(): void
             'name' => 'Cheikh',
             'email' => 'cheikh@gmail.com',
             'password' => bcrypt('CheikhDiatta02'),
+        ],
+        [
+            'name' => 'Aida',
+            'email' => 'aida@gmail.com',
+            'password' => bcrypt('Aida2025'),
         ],
     ];
 
